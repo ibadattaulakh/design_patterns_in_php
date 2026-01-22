@@ -1,0 +1,22 @@
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# PHP
+vendor/
+composer.lock
+
+# Database files (if you create any)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
